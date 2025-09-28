@@ -22,7 +22,7 @@
 ## **📥 Installation**
 
 ### **1. Téléchargement**
-- Téléchargez le [ZIP](https://github.com/Barthelemyosty/ClipTube/releases/tag/Download).
+- Téléchargez le [ZIP](https://github.com/barthelemy-osty/ClipTube/releases/tag/DOWNLOAD).
 - Décompressez le dossier dans l'emplacement de votre choix.
 
 ### **2. Prérequis**
